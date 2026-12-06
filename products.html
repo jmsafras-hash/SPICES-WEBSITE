@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Spices — SAFI SPICES | Pure Ceylon Spice Collection</title>
+  <meta name="description" content="Shop Safi Spices full range of pure Ceylon cinnamon, Kandy black peppercorns, green cardamom, golden turmeric, roasted curry blends, and luxury gift boxes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-parchment text-pepper antialiased selection:bg-saffron/30 selection:text-espresso">
+
+  <!-- Sticky Navbar -->
+  <header class="site-nav fixed top-0 left-0 right-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-saffron/15 border border-saffron/50 flex items-center justify-center group-hover:bg-saffron/25 transition">
+            <svg class="w-5 h-5 text-saffron" viewBox="0 0 32 32" fill="none"><path d="M16 3L19.5 11.5L28 15L19.5 18.5L16 27L12.5 18.5L4 15L12.5 11.5L16 3Z" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.2"/><circle cx="16" cy="15" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment block leading-none">SAFI SPICES</span>
+            <span class="text-[9px] uppercase tracking-[0.3em] text-saffron font-semibold block mt-1">Pure Ceylon Heritage</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment/90">
+          <a href="index.html" class="nav-link hover:text-saffron transition">Home</a>
+          <a href="products.html" class="nav-link active text-saffron">Our Spices</a>
+          <a href="about.html" class="nav-link hover:text-saffron transition">Our Story</a>
+          <a href="wholesale.html" class="nav-link hover:text-saffron transition">Wholesale</a>
+          <a href="recipes.html" class="nav-link hover:text-saffron transition">Recipes</a>
+          <a href="contact.html" class="nav-link hover:text-saffron transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-currency-toggle class="px-3 py-1.5 rounded-full border border-parchment/25 text-parchment text-xs font-semibold tracking-wider hover:border-saffron hover:text-saffron transition">LKR</button>
+          <button type="button" data-open-bag class="relative px-3.5 py-2 rounded-full bg-saffron text-espresso hover:bg-saffron-light font-semibold text-xs flex items-center gap-2 transition shadow-md">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span class="hidden sm:inline">Spice Bag</span>
+            <span data-bag-count class="hidden min-w-[20px] h-5 px-1 rounded-full bg-espresso text-parchment text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu" class="lg:hidden w-10 h-10 rounded-full border border-parchment/25 text-parchment flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-3 border-t border-parchment/15">
+        <div class="flex flex-col space-y-2.5 text-sm font-medium text-parchment">
+          <a href="index.html" class="py-1.5 hover:text-saffron">Home</a>
+          <a href="products.html" class="py-1.5 text-saffron font-semibold">Our Spices</a>
+          <a href="about.html" class="py-1.5 hover:text-saffron">Our Story</a>
+          <a href="wholesale.html" class="py-1.5 hover:text-saffron">Wholesale &amp; Export</a>
+          <a href="recipes.html" class="py-1.5 hover:text-saffron">Recipes &amp; Guide</a>
+          <a href="contact.html" class="py-1.5 hover:text-saffron">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero Header -->
+  <section class="relative pt-36 pb-20 bg-espresso text-parchment overflow-hidden grain-overlay">
+    <div class="absolute inset-0">
+      <img src="assets/images/hero-spices.jpg" alt="Safi Spices Collection Banner" class="w-full h-full object-cover opacity-30" />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/85 via-espresso/75 to-espresso"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xs uppercase tracking-[0.22em] text-saffron font-semibold mb-3">
+        <a href="index.html" class="hover:underline">Home</a> <span class="mx-2 text-parchment/40">/</span> Our Spices
+      </div>
+      <h1 class="font-serif text-5xl sm:text-6xl font-bold">The Ceylon Spice Vault</h1>
+      <p class="text-parchment/75 mt-4 max-w-2xl text-sm sm:text-base leading-relaxed">
+        Single-origin whole spices, stone-milled powders, and master-roasted Sri Lankan curry blends. Freshly packed with harvest lot traceability.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filter & Search Controls -->
+  <section class="sticky top-20 z-30 bg-parchment/95 backdrop-blur-md border-b border-sand-dark py-4 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <!-- Category Pills -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" data-filter-category="All" class="filter-pill active px-4 py-2 rounded-full border border-sand-dark bg-white text-xs font-semibold text-espresso hover:border-espresso transition">All Spices</button>
+        <button type="button" data-filter-category="Whole Spices" class="filter-pill px-4 py-2 rounded-full border border-sand-dark bg-white text-xs font-semibold text-espresso hover:border-espresso transition">Whole Spices</button>
+        <button type="button" data-filter-category="Ground Spices" class="filter-pill px-4 py-2 rounded-full border border-sand-dark bg-white text-xs font-semibold text-espresso hover:border-espresso transition">Ground Spices</button>
+        <button type="button" data-filter-category="Signature Blends" class="filter-pill px-4 py-2 rounded-full border border-sand-dark bg-white text-xs font-semibold text-espresso hover:border-espresso transition">Signature Blends</button>
+        <button type="button" data-filter-category="Gift & Export Sets" class="filter-pill px-4 py-2 rounded-full border border-sand-dark bg-white text-xs font-semibold text-espresso hover:border-espresso transition">Gift &amp; Export Sets</button>
+      </div>
+
+      <!-- Search + Sort -->
+      <div class="flex flex-wrap sm:flex-nowrap items-center gap-3">
+        <div class="relative flex-1 sm:w-64">
+          <svg class="w-4 h-4 text-nutmeg absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/></svg>
+          <input id="catalog-search" type="search" placeholder="Search cinnamon, kurundu, pepper..." class="w-full pl-10 pr-4 py-2 rounded-full bg-white border border-sand-dark text-xs text-espresso focus:outline-none focus:border-cinnamon" />
+        </div>
+        <select id="catalog-sort" class="px-4 py-2 rounded-full bg-white border border-sand-dark text-xs font-semibold text-espresso focus:outline-none focus:border-cinnamon">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="heat-desc">Heat Level: Spiciest</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Grid -->
+  <main class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between mb-7">
+      <p id="catalog-count" class="text-xs uppercase tracking-widest text-nutmeg font-semibold">Showing 12 authentic spices</p>
+      <p class="text-xs text-nutmeg hidden sm:block">Tip: Click any spice photo to choose 100g – 1kg pack weights.</p>
+    </div>
+
+    <div id="catalog-spices-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+    <!-- Freshness & Export Purity Guarantee Strip -->
+    <section class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+      <div class="p-6 rounded-3xl bg-sand/70 border border-sand-dark flex items-start gap-4">
+        <div class="w-11 h-11 rounded-2xl bg-espresso text-saffron flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <h3 class="font-serif text-xl font-bold text-espresso">100% Unadulterated</h3>
+          <p class="text-xs text-nutmeg mt-1 leading-relaxed">Zero starch, zero artificial colorants, zero synthetic preservatives—verified by independent Sri Lankan food labs.</p>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-3xl bg-sand/70 border border-sand-dark flex items-start gap-4">
+        <div class="w-11 h-11 rounded-2xl bg-espresso text-saffron flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <div>
+          <h3 class="font-serif text-xl font-bold text-espresso">Islandwide &amp; Global Delivery</h3>
+          <p class="text-xs text-nutmeg mt-1 leading-relaxed">24–48 hr courier across Colombo &amp; Sri Lanka. Express DHL air dispatch to UK, UAE, EU, USA &amp; Australia.</p>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-3xl bg-sand/70 border border-sand-dark flex items-start gap-4">
+        <div class="w-11 h-11 rounded-2xl bg-espresso text-saffron flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <h3 class="font-serif text-xl font-bold text-espresso">Milled Weekly</h3>
+          <p class="text-xs text-nutmeg mt-1 leading-relaxed">Ground spices are cold-milled every week in small lots so peak aroma hits your pan immediately.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bulk Order CTA -->
+    <section class="mt-16 rounded-3xl bg-espresso text-parchment p-8 sm:p-12 flex flex-col lg:flex-row items-center justify-between gap-6 reveal">
+      <div>
+        <p class="text-xs uppercase tracking-[0.24em] text-saffron font-semibold">Need 5kg – 1,000kg Bulk Orders?</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Special Pricing for Restaurants, Retailers &amp; Exporters</h2>
+      </div>
+      <a href="wholesale.html" class="btn-primary px-8 py-4 rounded-full bg-saffron hover:bg-saffron-light text-espresso font-bold text-sm shrink-0">
+        Explore Wholesale Desk →
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-parchment/80 py-12 mt-12 border-t border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment">SAFI SPICES</span>
+        <p class="text-xs text-parchment/55 mt-1">© 2026 Safi Spices (Pvt) Ltd. Pure Product of Sri Lanka.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-saffron transition">Home</a>
+        <a href="about.html" class="hover:text-saffron transition">Our Story</a>
+        <a href="wholesale.html" class="hover:text-saffron transition">Wholesale</a>
+        <a href="recipes.html" class="hover:text-saffron transition">Recipes</a>
+        <a href="contact.html" class="hover:text-saffron transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

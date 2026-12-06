@@ -1,0 +1,228 @@
+/* ==========================================================================
+   SAFI SPICES — Custom Luxury Editorial Stylesheet
+   Pure CSS companion to Tailwind CSS (No Node.js required)
+   ========================================================================== */
+
+:root {
+  --parchment: #FAF6F0;
+  --sand: #F2E9DC;
+  --espresso: #1A120B;
+  --cinnamon: #B84A27;
+  --saffron: #D49A2A;
+  --cardamom: #2E4A36;
+  --pepper: #1E1610;
+  --nutmeg: #635347;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--parchment);
+  color: var(--pepper);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--sand);
+}
+::-webkit-scrollbar-thumb {
+  background: #A98E76;
+  border-radius: 999px;
+  border: 2px solid var(--sand);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cinnamon);
+}
+
+/* Subtle organic linen texture overlay for hero & dark banners */
+.grain-overlay {
+  position: relative;
+}
+.grain-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: radial-gradient(#ffffff 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+/* Navbar scroll states */
+.site-nav {
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease, backdrop-filter 0.35s ease;
+}
+.site-nav.nav-scrolled {
+  background-color: rgba(26, 18, 11, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Nav link animated gold underline */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1.5px;
+  background: var(--saffron);
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Smooth scroll-reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* Card image luxury zoom */
+.spice-card-img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.spice-card:hover .spice-card-img {
+  transform: scale(1.07);
+}
+
+/* Gold shimmer accent button */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(184, 74, 39, 0.45);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Marquee / Heritage ticker */
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Drawer & Modal transitions */
+.drawer-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.drawer-panel {
+  transform: translateX(100%);
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.drawer-backdrop.open .drawer-panel {
+  transform: translateX(0);
+}
+
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.modal-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-card {
+  transform: scale(0.95) translateY(14px);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.modal-backdrop.open .modal-card {
+  transform: scale(1) translateY(0);
+}
+
+/* Toast notification */
+.safi-toast {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+.safi-toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Decorative fine border ornament */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 154, 42, 0.5), transparent);
+}
+
+/* FAQ Accordion smooth toggle */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+}
+.faq-item.open .faq-answer {
+  max-height: 360px;
+}
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Active filter pill */
+.filter-pill.active {
+  background-color: var(--espresso);
+  color: #FAF6F0;
+  border-color: var(--espresso);
+}
+
+/* Subtle floating animation for badges */
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-float-soft {
+  animation: floatSoft 5s ease-in-out infinite;
+}

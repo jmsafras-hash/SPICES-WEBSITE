@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story — SAFI SPICES | Sri Lankan Highland Spice Heritage</title>
+  <meta name="description" content="Learn how Safi Spices partners directly with Sri Lankan spice farmers across Matale, Kandy, and Matara to craft pure, lab-verified Ceylon spices." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-parchment text-pepper antialiased selection:bg-saffron/30 selection:text-espresso">
+
+  <!-- Sticky Navbar -->
+  <header class="site-nav fixed top-0 left-0 right-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-saffron/15 border border-saffron/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-saffron" viewBox="0 0 32 32" fill="none"><path d="M16 3L19.5 11.5L28 15L19.5 18.5L16 27L12.5 18.5L4 15L12.5 11.5L16 3Z" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.2"/><circle cx="16" cy="15" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment block leading-none">SAFI SPICES</span>
+            <span class="text-[9px] uppercase tracking-[0.3em] text-saffron font-semibold block mt-1">Pure Ceylon Heritage</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment/90">
+          <a href="index.html" class="nav-link hover:text-saffron transition">Home</a>
+          <a href="products.html" class="nav-link hover:text-saffron transition">Our Spices</a>
+          <a href="about.html" class="nav-link active text-saffron">Our Story</a>
+          <a href="wholesale.html" class="nav-link hover:text-saffron transition">Wholesale</a>
+          <a href="recipes.html" class="nav-link hover:text-saffron transition">Recipes</a>
+          <a href="contact.html" class="nav-link hover:text-saffron transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-currency-toggle class="px-3 py-1.5 rounded-full border border-parchment/25 text-parchment text-xs font-semibold tracking-wider hover:border-saffron hover:text-saffron transition">LKR</button>
+          <button type="button" data-open-bag class="relative px-3.5 py-2 rounded-full bg-saffron text-espresso hover:bg-saffron-light font-semibold text-xs flex items-center gap-2 transition shadow-md">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span class="hidden sm:inline">Spice Bag</span>
+            <span data-bag-count class="hidden min-w-[20px] h-5 px-1 rounded-full bg-espresso text-parchment text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu" class="lg:hidden w-10 h-10 rounded-full border border-parchment/25 text-parchment flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-3 border-t border-parchment/15">
+        <div class="flex flex-col space-y-2.5 text-sm font-medium text-parchment">
+          <a href="index.html" class="py-1.5 hover:text-saffron">Home</a>
+          <a href="products.html" class="py-1.5 hover:text-saffron">Our Spices</a>
+          <a href="about.html" class="py-1.5 text-saffron font-semibold">Our Story</a>
+          <a href="wholesale.html" class="py-1.5 hover:text-saffron">Wholesale &amp; Export</a>
+          <a href="recipes.html" class="py-1.5 hover:text-saffron">Recipes &amp; Guide</a>
+          <a href="contact.html" class="py-1.5 hover:text-saffron">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Story Hero -->
+  <section class="relative pt-36 pb-24 bg-espresso text-parchment overflow-hidden grain-overlay">
+    <div class="absolute inset-0">
+      <img src="assets/images/spice-plantation.jpg" alt="Sri Lankan Highland Spice Gardens" class="w-full h-full object-cover opacity-40" />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/80 via-espresso/65 to-espresso"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xs uppercase tracking-[0.22em] text-saffron font-semibold mb-3">
+        <a href="index.html" class="hover:underline">Home</a> <span class="mx-2 text-parchment/40">/</span> Our Story
+      </div>
+      <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold max-w-4xl leading-tight">
+        Rooted in Ceylon Soil.<br />
+        <span class="italic font-medium text-saffron">Crafted Without Compromise.</span>
+      </h1>
+      <p class="text-parchment/80 mt-5 max-w-2xl text-base leading-relaxed">
+        Safi Spices was founded on a simple conviction: Sri Lanka grows the most aromatic spices on earth, and the world deserves to experience them pure, fresh, and ethically traded.
+      </p>
+    </div>
+  </section>
+
+  <!-- Heritage Narrative Split -->
+  <section class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 reveal">
+        <p class="text-xs uppercase tracking-[0.25em] text-cinnamon font-semibold">The Safi Philosophy</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso mt-2 leading-tight">
+          From Family Spice Groves to Global Kitchens.
+        </h2>
+        <p class="text-nutmeg mt-5 leading-relaxed">
+          For centuries, merchants sailed across oceans to Ceylon in search of true cinnamon, bold black pepper, and emerald cardamom. Yet modern mass-market spice supply chains diluted that legacy—blending old harvests, stripping essential oils, and underpaying growers.
+        </p>
+        <p class="text-nutmeg mt-4 leading-relaxed">
+          At <strong class="text-espresso">Safi Spices</strong>, we rebuilt the journey from the roots up. Every week, our spice masters inspect smallholder harvests across Matale, Kandy, Kurunegala, and Matara—buying top-grade lots directly from farming families at premium fair-trade prices.
+        </p>
+
+        <div class="mt-8 grid grid-cols-3 gap-4 pt-6 border-t border-sand-dark">
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-cinnamon">42+</p>
+            <p class="text-xs text-nutmeg mt-1">Partner Family Farms</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-cinnamon">0%</p>
+            <p class="text-xs text-nutmeg mt-1">Fillers or Artificial Dye</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-cinnamon">18+</p>
+            <p class="text-xs text-nutmeg mt-1">Countries Shipped</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 reveal reveal-delay-1 grid grid-cols-2 gap-4">
+        <img src="assets/images/ceylon-cinnamon.jpg" alt="Alba Ceylon Cinnamon Quills" class="w-full h-64 sm:h-80 object-cover rounded-3xl shadow-warm mt-8" />
+        <img src="assets/images/black-pepper.jpg" alt="Kandy Black Peppercorns" class="w-full h-64 sm:h-80 object-cover rounded-3xl shadow-warm" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Step Harvest to Kitchen Process -->
+  <section class="py-20 bg-sand/70 border-y border-sand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-xs uppercase tracking-[0.26em] text-cinnamon font-semibold">Craftsmanship Timeline</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso mt-2">From Estate Harvest to Your Kitchen</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="reveal bg-white p-7 rounded-3xl border border-sand-dark shadow-sm">
+          <span class="font-serif text-4xl font-bold text-saffron">01</span>
+          <h3 class="font-serif text-2xl font-bold text-espresso mt-3">Peak-Ripe Hand Harvest</h3>
+          <p class="text-sm text-nutmeg mt-2 leading-relaxed">Skilled cinnamon peelers and highland growers harvest only mature inner bark, bold pepper berries, and emerald cardamom pods.</p>
+        </div>
+        <div class="reveal reveal-delay-1 bg-white p-7 rounded-3xl border border-sand-dark shadow-sm">
+          <span class="font-serif text-4xl font-bold text-saffron">02</span>
+          <h3 class="font-serif text-2xl font-bold text-espresso mt-3">Natural Sun &amp; Shade Curing</h3>
+          <p class="text-sm text-nutmeg mt-2 leading-relaxed">Gentle tropical sun-curing and shade-drying preserve natural pigments—like vibrant emerald cardamom and deep amber turmeric.</p>
+        </div>
+        <div class="reveal reveal-delay-2 bg-white p-7 rounded-3xl border border-sand-dark shadow-sm">
+          <span class="font-serif text-4xl font-bold text-saffron">03</span>
+          <h3 class="font-serif text-2xl font-bold text-espresso mt-3">Small-Batch Cold Milling</h3>
+          <p class="text-sm text-nutmeg mt-2 leading-relaxed">Precision low-heat grinding prevents friction burn, locking in volatile aromatic oils that define true Sri Lankan flavor.</p>
+        </div>
+        <div class="reveal reveal-delay-3 bg-white p-7 rounded-3xl border border-sand-dark shadow-sm">
+          <span class="font-serif text-4xl font-bold text-saffron">04</span>
+          <h3 class="font-serif text-2xl font-bold text-espresso mt-3">Lab Test &amp; Aroma Seal</h3>
+          <p class="text-sm text-nutmeg mt-2 leading-relaxed">Every batch passes moisture, microbiology, and purity checks before sealing in UV-proof matte pouches and amber glass.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Regional Origins Spotlight -->
+  <section class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <p class="text-xs uppercase tracking-[0.26em] text-cinnamon font-semibold">Sri Lankan Terroir</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso mt-2">Our Sourcing Regions</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <div class="reveal p-8 rounded-3xl bg-espresso text-parchment border border-saffron/25">
+        <p class="text-xs uppercase tracking-widest text-saffron font-semibold">Southern Province</p>
+        <h3 class="font-serif text-3xl font-bold mt-2">Matara &amp; Galle</h3>
+        <p class="text-sm text-parchment/75 mt-3 leading-relaxed">
+          Coastal sandy-loam soils and humid sea breezes produce the world’s finest <strong>Alba &amp; C5 True Ceylon Cinnamon</strong> with unmatched floral sweetness.
+        </p>
+      </div>
+
+      <div class="reveal reveal-delay-1 p-8 rounded-3xl bg-espresso text-parchment border border-saffron/25">
+        <p class="text-xs uppercase tracking-widest text-saffron font-semibold">Central Highlands</p>
+        <h3 class="font-serif text-3xl font-bold mt-2">Matale &amp; Kandy</h3>
+        <p class="text-sm text-parchment/75 mt-3 leading-relaxed">
+          Sri Lanka’s legendary Spice Triangle yields oil-rich <strong>Black Peppercorns, Hand-Picked Cloves, Nutmeg, and Knuckles Green Cardamom</strong>.
+        </p>
+      </div>
+
+      <div class="reveal reveal-delay-2 p-8 rounded-3xl bg-espresso text-parchment border border-saffron/25">
+        <p class="text-xs uppercase tracking-widest text-saffron font-semibold">North Western &amp; Dry Zone</p>
+        <h3 class="font-serif text-3xl font-bold mt-2">Kurunegala &amp; Anuradhapura</h3>
+        <p class="text-sm text-parchment/75 mt-3 leading-relaxed">
+          Mineral-rich dry-zone sunlight produces heirloom <strong>High-Curcumin Golden Turmeric</strong> and intensely crimson <strong>Sun-Ripened Red Chilies</strong>.
+        </p>
+      </div>
+    </div>
+
+    <!-- Quality Certifications Strip -->
+    <div class="mt-16 p-8 sm:p-10 rounded-3xl bg-white border border-sand-dark shadow-warm flex flex-col lg:flex-row items-center justify-between gap-8 reveal">
+      <div>
+        <p class="text-xs uppercase tracking-[0.24em] text-cinnamon font-semibold">Quality Assurance</p>
+        <h3 class="font-serif text-3xl font-bold text-espresso mt-1">Export-Grade Standards on Every Pouch</h3>
+        <p class="text-sm text-nutmeg mt-2 max-w-xl">Whether you buy a single 100g pouch for home cooking or a 20ft container for export, you receive the exact same certified purity.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <span class="px-4 py-2.5 rounded-xl bg-parchment border border-sand-dark text-xs font-bold text-espresso">ISO 22000 Food Safety</span>
+        <span class="px-4 py-2.5 rounded-xl bg-parchment border border-sand-dark text-xs font-bold text-espresso">HACCP &amp; GMP</span>
+        <span class="px-4 py-2.5 rounded-xl bg-parchment border border-sand-dark text-xs font-bold text-espresso">Pure Ceylon Origin</span>
+        <span class="px-4 py-2.5 rounded-xl bg-parchment border border-sand-dark text-xs font-bold text-espresso">100% Vegan &amp; Natural</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-parchment/80 py-12 border-t border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment">SAFI SPICES</span>
+        <p class="text-xs text-parchment/55 mt-1">© 2026 Safi Spices (Pvt) Ltd. Pure Product of Sri Lanka.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-saffron transition">Home</a>
+        <a href="products.html" class="hover:text-saffron transition">Our Spices</a>
+        <a href="wholesale.html" class="hover:text-saffron transition">Wholesale</a>
+        <a href="recipes.html" class="hover:text-saffron transition">Recipes</a>
+        <a href="contact.html" class="hover:text-saffron transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

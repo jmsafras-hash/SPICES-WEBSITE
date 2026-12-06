@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — SAFI SPICES | Direct Orders, Showroom &amp; Export Desk</title>
+  <meta name="description" content="Contact Safi Spices in Sri Lanka for retail spice orders, showroom visits, WhatsApp concierge, and global wholesale export inquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-parchment text-pepper antialiased selection:bg-saffron/30 selection:text-espresso">
+
+  <!-- Sticky Navbar -->
+  <header class="site-nav fixed top-0 left-0 right-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-saffron/15 border border-saffron/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-saffron" viewBox="0 0 32 32" fill="none"><path d="M16 3L19.5 11.5L28 15L19.5 18.5L16 27L12.5 18.5L4 15L12.5 11.5L16 3Z" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.2"/><circle cx="16" cy="15" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment block leading-none">SAFI SPICES</span>
+            <span class="text-[9px] uppercase tracking-[0.3em] text-saffron font-semibold block mt-1">Pure Ceylon Heritage</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment/90">
+          <a href="index.html" class="nav-link hover:text-saffron transition">Home</a>
+          <a href="products.html" class="nav-link hover:text-saffron transition">Our Spices</a>
+          <a href="about.html" class="nav-link hover:text-saffron transition">Our Story</a>
+          <a href="wholesale.html" class="nav-link hover:text-saffron transition">Wholesale</a>
+          <a href="recipes.html" class="nav-link hover:text-saffron transition">Recipes</a>
+          <a href="contact.html" class="nav-link active text-saffron">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-currency-toggle class="px-3 py-1.5 rounded-full border border-parchment/25 text-parchment text-xs font-semibold tracking-wider hover:border-saffron hover:text-saffron transition">LKR</button>
+          <button type="button" data-open-bag class="relative px-3.5 py-2 rounded-full bg-saffron text-espresso hover:bg-saffron-light font-semibold text-xs flex items-center gap-2 transition shadow-md">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span class="hidden sm:inline">Spice Bag</span>
+            <span data-bag-count class="hidden min-w-[20px] h-5 px-1 rounded-full bg-espresso text-parchment text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu" class="lg:hidden w-10 h-10 rounded-full border border-parchment/25 text-parchment flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-3 border-t border-parchment/15">
+        <div class="flex flex-col space-y-2.5 text-sm font-medium text-parchment">
+          <a href="index.html" class="py-1.5 hover:text-saffron">Home</a>
+          <a href="products.html" class="py-1.5 hover:text-saffron">Our Spices</a>
+          <a href="about.html" class="py-1.5 hover:text-saffron">Our Story</a>
+          <a href="wholesale.html" class="py-1.5 hover:text-saffron">Wholesale &amp; Export</a>
+          <a href="recipes.html" class="py-1.5 hover:text-saffron">Recipes &amp; Guide</a>
+          <a href="contact.html" class="py-1.5 text-saffron font-semibold">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="relative pt-36 pb-20 bg-espresso text-parchment overflow-hidden grain-overlay">
+    <div class="absolute inset-0">
+      <img src="assets/images/hero-spices.jpg" alt="Contact Safi Spices" class="w-full h-full object-cover opacity-25" />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/85 to-espresso"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xs uppercase tracking-[0.22em] text-saffron font-semibold mb-3">
+        <a href="index.html" class="hover:underline">Home</a> <span class="mx-2 text-parchment/40">/</span> Contact
+      </div>
+      <h1 class="font-serif text-5xl sm:text-6xl font-bold">Let’s Talk Spices.</h1>
+      <p class="text-parchment/75 mt-4 max-w-2xl text-base leading-relaxed">
+        Questions about a retail order, corporate gift hampers, or global shipping? Reach our Sri Lanka spice mill and export desk directly.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Cards + Form Grid -->
+  <main class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <!-- Left Info Stack -->
+      <div class="lg:col-span-5 space-y-6 reveal">
+        <div class="p-7 rounded-3xl bg-white border border-sand-dark shadow-sm">
+          <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Direct Hotline &amp; WhatsApp</p>
+          <p class="font-serif text-3xl font-bold text-espresso mt-2">+94 77 123 4567</p>
+          <p class="text-xs text-nutmeg mt-1">Instant spice ordering, stock checks &amp; delivery tracking.</p>
+          <a href="https://wa.me/94771234567?text=Hello%20Safi%20Spices!" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-cardamom hover:bg-cardamom-light text-parchment text-xs font-semibold transition">
+            Chat on WhatsApp Now →
+          </a>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-white border border-sand-dark shadow-sm space-y-4">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Colombo Showroom &amp; Export Office</p>
+            <p class="text-sm font-semibold text-espresso mt-1">No. 48 Spice Garden Road, Colombo 03, Sri Lanka</p>
+          </div>
+          <div class="pt-3 border-t border-sand">
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Highland Milling &amp; Packing House</p>
+            <p class="text-sm font-semibold text-espresso mt-1">Matale Spice Estate Zone, Central Province, Sri Lanka</p>
+          </div>
+          <div class="pt-3 border-t border-sand">
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Email Desks</p>
+            <p class="text-sm text-espresso mt-1">General &amp; Retail: <a href="mailto:hello@safispices.com" class="font-semibold text-cinnamon hover:underline">hello@safispices.com</a></p>
+            <p class="text-sm text-espresso">Exports &amp; B2B: <a href="mailto:export@safispices.com" class="font-semibold text-cinnamon hover:underline">export@safispices.com</a></p>
+          </div>
+          <div class="pt-3 border-t border-sand">
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Opening Hours</p>
+            <p class="text-sm text-nutmeg mt-1">Monday – Saturday: 8:30 AM – 6:30 PM (IST)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Message Form -->
+      <div class="lg:col-span-7 reveal reveal-delay-1">
+        <div class="bg-white rounded-[2rem] border border-sand-dark shadow-warm p-8 sm:p-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso">Send Us a Direct Message</h2>
+          <p class="text-sm text-nutmeg mt-2">Fill in your details and our team will reply promptly.</p>
+
+          <form data-safi-form="contact" class="mt-7 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-espresso mb-1.5">Your Name *</label>
+                <input type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-parchment border border-sand-dark text-sm focus:outline-none focus:border-cinnamon" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-espresso mb-1.5">Email Address *</label>
+                <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-parchment border border-sand-dark text-sm focus:outline-none focus:border-cinnamon" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-espresso mb-1.5">Phone / WhatsApp</label>
+                <input type="tel" placeholder="+94 7X XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-parchment border border-sand-dark text-sm focus:outline-none focus:border-cinnamon" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-espresso mb-1.5">Subject</label>
+                <select class="w-full px-4 py-3 rounded-xl bg-parchment border border-sand-dark text-sm focus:outline-none focus:border-cinnamon">
+                  <option>Retail Spice Order</option>
+                  <option>Corporate Gift Hampers</option>
+                  <option>International Shipping Inquiry</option>
+                  <option>Wholesale / Export Desk</option>
+                  <option>General Question</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-espresso mb-1.5">Message *</label>
+              <textarea rows="5" required placeholder="Tell us how we can help..." class="w-full px-4 py-3 rounded-xl bg-parchment border border-sand-dark text-sm focus:outline-none focus:border-cinnamon"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary w-full py-4 rounded-xl bg-espresso hover:bg-cinnamon text-parchment font-bold text-sm tracking-wide">
+              Send Message to Safi Spices
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive FAQ Accordion -->
+    <section id="faq" class="mt-24 max-w-4xl mx-auto reveal">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.26em] text-cinnamon font-semibold">Quick Answers</p>
+        <h2 class="font-serif text-4xl font-bold text-espresso mt-1">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-3.5">
+        <div class="faq-item open bg-white rounded-2xl border border-sand-dark px-6 py-4">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="font-serif text-xl font-bold text-espresso">How do I know Safi Cinnamon is genuine Ceylon Cinnamon and not Cassia?</span>
+            <svg class="faq-chevron w-5 h-5 text-cinnamon transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer pt-3 text-sm text-nutmeg leading-relaxed">
+            True Ceylon cinnamon (Cinnamomum verum) is hand-rolled from ultra-thin, papery, light tan inner bark layers—similar to a fine cigar—and crumbles gently between your fingers. Cassia is a single hard, dark, thick hollow tube. Every Safi Spices batch is 100% single-origin Southern Sri Lanka Ceylon cinnamon.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-sand-dark px-6 py-4">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="font-serif text-xl font-bold text-espresso">Do you deliver islandwide across Sri Lanka and overseas?</span>
+            <svg class="faq-chevron w-5 h-5 text-cinnamon transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer pt-3 text-sm text-nutmeg leading-relaxed">
+            Yes! Orders within Colombo &amp; suburbs arrive within 24 hours, and islandwide Sri Lanka delivery takes 2–3 working days (free shipping on orders over LKR 6,500). We also ship worldwide via DHL Express &amp; air freight in 4–7 days.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-sand-dark px-6 py-4">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="font-serif text-xl font-bold text-espresso">Can I order custom gift boxes for weddings, Ramadan, Avurudu, or corporate gifting?</span>
+            <svg class="faq-chevron w-5 h-5 text-cinnamon transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer pt-3 text-sm text-nutmeg leading-relaxed">
+            Absolutely. We create bespoke amber-jar spice coffrets with custom gold-foil greeting cards or company logos starting from 15 gift boxes. Contact our WhatsApp concierge for curated corporate pricing.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-sand-dark px-6 py-4">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="font-serif text-xl font-bold text-espresso">How should I store Safi Spices to preserve maximum freshness?</span>
+            <svg class="faq-chevron w-5 h-5 text-cinnamon transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer pt-3 text-sm text-nutmeg leading-relaxed">
+            Keep your spices tightly sealed in our UV-blocking zip pouches or airtight amber glass jars away from direct stove steam and sunlight. Stored cool and dry, whole spices remain intensely aromatic for 18–24 months.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-parchment/80 py-12 border-t border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment">SAFI SPICES</span>
+        <p class="text-xs text-parchment/55 mt-1">© 2026 Safi Spices (Pvt) Ltd. Pure Product of Sri Lanka.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-saffron transition">Home</a>
+        <a href="products.html" class="hover:text-saffron transition">Our Spices</a>
+        <a href="about.html" class="hover:text-saffron transition">Our Story</a>
+        <a href="wholesale.html" class="hover:text-saffron transition">Wholesale</a>
+        <a href="recipes.html" class="hover:text-saffron transition">Recipes</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

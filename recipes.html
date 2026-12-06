@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipes &amp; Spice Pairing Guide — SAFI SPICES</title>
+  <meta name="description" content="Authentic Sri Lankan recipes, culinary techniques, and wellness pairing guides featuring Safi Spices pure Ceylon cinnamon, black pepper, turmeric, and roasted curry blends." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-parchment text-pepper antialiased selection:bg-saffron/30 selection:text-espresso">
+
+  <!-- Sticky Navbar -->
+  <header class="site-nav fixed top-0 left-0 right-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-saffron/15 border border-saffron/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-saffron" viewBox="0 0 32 32" fill="none"><path d="M16 3L19.5 11.5L28 15L19.5 18.5L16 27L12.5 18.5L4 15L12.5 11.5L16 3Z" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.2"/><circle cx="16" cy="15" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment block leading-none">SAFI SPICES</span>
+            <span class="text-[9px] uppercase tracking-[0.3em] text-saffron font-semibold block mt-1">Pure Ceylon Heritage</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment/90">
+          <a href="index.html" class="nav-link hover:text-saffron transition">Home</a>
+          <a href="products.html" class="nav-link hover:text-saffron transition">Our Spices</a>
+          <a href="about.html" class="nav-link hover:text-saffron transition">Our Story</a>
+          <a href="wholesale.html" class="nav-link hover:text-saffron transition">Wholesale</a>
+          <a href="recipes.html" class="nav-link active text-saffron">Recipes</a>
+          <a href="contact.html" class="nav-link hover:text-saffron transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-currency-toggle class="px-3 py-1.5 rounded-full border border-parchment/25 text-parchment text-xs font-semibold tracking-wider hover:border-saffron hover:text-saffron transition">LKR</button>
+          <button type="button" data-open-bag class="relative px-3.5 py-2 rounded-full bg-saffron text-espresso hover:bg-saffron-light font-semibold text-xs flex items-center gap-2 transition shadow-md">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span class="hidden sm:inline">Spice Bag</span>
+            <span data-bag-count class="hidden min-w-[20px] h-5 px-1 rounded-full bg-espresso text-parchment text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu" class="lg:hidden w-10 h-10 rounded-full border border-parchment/25 text-parchment flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-3 border-t border-parchment/15">
+        <div class="flex flex-col space-y-2.5 text-sm font-medium text-parchment">
+          <a href="index.html" class="py-1.5 hover:text-saffron">Home</a>
+          <a href="products.html" class="py-1.5 hover:text-saffron">Our Spices</a>
+          <a href="about.html" class="py-1.5 hover:text-saffron">Our Story</a>
+          <a href="wholesale.html" class="py-1.5 hover:text-saffron">Wholesale &amp; Export</a>
+          <a href="recipes.html" class="py-1.5 text-saffron font-semibold">Recipes &amp; Guide</a>
+          <a href="contact.html" class="py-1.5 hover:text-saffron">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative pt-36 pb-20 bg-espresso text-parchment overflow-hidden grain-overlay">
+    <div class="absolute inset-0">
+      <img src="assets/images/culinary-feast.jpg" alt="Sri Lankan Gourmet Culinary Feast" class="w-full h-full object-cover opacity-35" />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/80 via-espresso/70 to-espresso"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xs uppercase tracking-[0.22em] text-saffron font-semibold mb-3">
+        <a href="index.html" class="hover:underline">Home</a> <span class="mx-2 text-parchment/40">/</span> Recipes &amp; Spice Guide
+      </div>
+      <h1 class="font-serif text-5xl sm:text-6xl font-bold">The Safi Culinary Journal</h1>
+      <p class="text-parchment/80 mt-4 max-w-2xl text-base leading-relaxed">
+        Authentic Sri Lankan recipes, chef tempering secrets, and wellness pairings designed to bring out the fullest aroma of every Safi spice.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Recipes Grid -->
+  <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- Recipe 1 -->
+      <article class="reveal bg-white rounded-3xl overflow-hidden border border-sand-dark shadow-warm flex flex-col">
+        <div class="relative h-64 bg-espresso">
+          <img src="assets/images/culinary-feast.jpg" alt="Matale Royal Roasted Black Curry" class="w-full h-full object-cover" />
+          <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-espresso/85 text-saffron text-xs font-semibold">45 Mins • Medium-Hot</span>
+        </div>
+        <div class="p-7 flex-1 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Signature Main Dish</p>
+            <h2 class="font-serif text-3xl font-bold text-espresso mt-1">Matale Royal Roasted Black Chicken Curry</h2>
+            <p class="text-sm text-nutmeg mt-3 leading-relaxed">
+              Slow-simmered in a clay pot with caramelized shallots, fresh curry leaves, rich coconut milk, and 2 tablespoons of <strong>Safi Royal Roasted Curry Powder</strong> plus freshly cracked Kandy black pepper.
+            </p>
+            <div class="mt-4 p-4 rounded-2xl bg-parchment border border-sand-dark text-xs text-espresso space-y-1.5">
+              <p class="font-bold uppercase tracking-wider text-cinnamon">Key Safi Spices Used:</p>
+              <p>• 2 tbsp Safi Royal Roasted Curry Powder • 1 tsp Coarse Cracked Pepper • 1 Alba Cinnamon Quill • 3 Green Cardamom Pods</p>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center justify-between pt-4 border-t border-sand">
+            <span class="text-xs text-nutmeg">Serves 4 – 6</span>
+            <button type="button" onclick="window.SafiApp && window.SafiApp.addToBag('royal-roasted-curry')" class="px-4 py-2 rounded-full bg-espresso text-parchment text-xs font-semibold hover:bg-cinnamon transition">
+              + Add Curry Blend to Bag
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recipe 2 -->
+      <article class="reveal reveal-delay-1 bg-white rounded-3xl overflow-hidden border border-sand-dark shadow-warm flex flex-col">
+        <div class="relative h-64 bg-espresso">
+          <img src="assets/images/turmeric-chili.jpg" alt="Golden Turmeric Coconut Dhal" class="w-full h-full object-cover" />
+          <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-espresso/85 text-saffron text-xs font-semibold">25 Mins • Everyday Comfort</span>
+        </div>
+        <div class="p-7 flex-1 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Sri Lankan Classic</p>
+            <h2 class="font-serif text-3xl font-bold text-espresso mt-1">Velvety Golden Turmeric Parippu (Tempered Dhal)</h2>
+            <p class="text-sm text-nutmeg mt-3 leading-relaxed">
+              Red lentils gently simmered with creamy coconut milk, fragrant pandan leaf, and <strong>Safi Sun-Cured Golden Turmeric</strong>—finished with a sizzling mustard-seed and roasted chili temper.
+            </p>
+            <div class="mt-4 p-4 rounded-2xl bg-parchment border border-sand-dark text-xs text-espresso space-y-1.5">
+              <p class="font-bold uppercase tracking-wider text-cinnamon">Key Safi Spices Used:</p>
+              <p>• 1 tsp Golden Turmeric (5.5% Curcumin) • 1 tsp Everyday Unroasted Curry • ½ tsp Fiery Roasted Chili</p>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center justify-between pt-4 border-t border-sand">
+            <span class="text-xs text-nutmeg">Serves 4</span>
+            <button type="button" onclick="window.SafiApp && window.SafiApp.addToBag('golden-turmeric-powder')" class="px-4 py-2 rounded-full bg-espresso text-parchment text-xs font-semibold hover:bg-cinnamon transition">
+              + Add Golden Turmeric to Bag
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recipe 3 -->
+      <article class="reveal bg-white rounded-3xl overflow-hidden border border-sand-dark shadow-warm flex flex-col">
+        <div class="relative h-64 bg-espresso">
+          <img src="assets/images/ceylon-cinnamon.jpg" alt="Spiced Ceylon Saffron Yellow Rice" class="w-full h-full object-cover" />
+          <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-espresso/85 text-saffron text-xs font-semibold">35 Mins • Festive</span>
+        </div>
+        <div class="p-7 flex-1 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Festive Centerpiece</p>
+            <h2 class="font-serif text-3xl font-bold text-espresso mt-1">Aromatic Ceylon Ghee Yellow Rice (Kaha Bath)</h2>
+            <p class="text-sm text-nutmeg mt-3 leading-relaxed">
+              Fluffy Samba or Basmati rice toasted in clarified butter with bruised emerald cardamom, cloves, and Alba cinnamon quills, topped with golden fried cashews and sweet raisins.
+            </p>
+            <div class="mt-4 p-4 rounded-2xl bg-parchment border border-sand-dark text-xs text-espresso space-y-1.5">
+              <p class="font-bold uppercase tracking-wider text-cinnamon">Key Safi Spices Used:</p>
+              <p>• 2 Alba Ceylon Cinnamon Quills • 5 Emerald Cardamom Pods • 4 Ceylon Cloves • ½ tsp Golden Turmeric</p>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center justify-between pt-4 border-t border-sand">
+            <span class="text-xs text-nutmeg">Serves 6</span>
+            <button type="button" onclick="window.SafiApp && window.SafiApp.addToBag('alba-ceylon-cinnamon')" class="px-4 py-2 rounded-full bg-espresso text-parchment text-xs font-semibold hover:bg-cinnamon transition">
+              + Add Alba Cinnamon to Bag
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recipe 4 -->
+      <article class="reveal reveal-delay-1 bg-white rounded-3xl overflow-hidden border border-sand-dark shadow-warm flex flex-col">
+        <div class="relative h-64 bg-espresso">
+          <img src="assets/images/cardamom-cloves.jpg" alt="Artisan Ceylon Spiced Chai" class="w-full h-full object-cover" />
+          <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-espresso/85 text-saffron text-xs font-semibold">10 Mins • Café Style</span>
+        </div>
+        <div class="p-7 flex-1 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-cinnamon font-semibold">Wellness &amp; Tea Ritual</p>
+            <h2 class="font-serif text-3xl font-bold text-espresso mt-1">Highland Cardamom &amp; Cinnamon Masala Chai</h2>
+            <p class="text-sm text-nutmeg mt-3 leading-relaxed">
+              Simmer strong Ceylon BOPF black tea with velvety milk, palm jaggery, and a generous spoonful of <strong>Safi Artisan Chai &amp; Masala Infusion</strong> for an unforgettable aromatic cup.
+            </p>
+            <div class="mt-4 p-4 rounded-2xl bg-parchment border border-sand-dark text-xs text-espresso space-y-1.5">
+              <p class="font-bold uppercase tracking-wider text-cinnamon">Key Safi Spices Used:</p>
+              <p>• 1 tsp Safi Chai &amp; Masala Infusion • 2 Crushed Emerald Cardamom Pods</p>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center justify-between pt-4 border-t border-sand">
+            <span class="text-xs text-nutmeg">Serves 2</span>
+            <button type="button" onclick="window.SafiApp && window.SafiApp.addToBag('artisan-chai-masala')" class="px-4 py-2 rounded-full bg-espresso text-parchment text-xs font-semibold hover:bg-cinnamon transition">
+              + Add Chai Masala to Bag
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Interactive Spice Pairing & Wellness Guide -->
+  <section class="py-20 bg-sand/70 border-y border-sand-dark">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal" data-tab-group>
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.26em] text-cinnamon font-semibold">Interactive Aroma Guide</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso mt-2">Master Spice Pairings &amp; Health Benefits</h2>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-2.5 mb-8">
+        <button type="button" data-tab-target="cinnamon" class="px-5 py-2.5 rounded-full bg-espresso text-parchment text-xs font-bold tracking-wide transition">Ceylon Cinnamon</button>
+        <button type="button" data-tab-target="pepper" class="px-5 py-2.5 rounded-full bg-white text-espresso border border-sand-dark text-xs font-bold tracking-wide transition">Kandy Black Pepper</button>
+        <button type="button" data-tab-target="turmeric" class="px-5 py-2.5 rounded-full bg-white text-espresso border border-sand-dark text-xs font-bold tracking-wide transition">Golden Turmeric</button>
+        <button type="button" data-tab-target="cardamom" class="px-5 py-2.5 rounded-full bg-white text-espresso border border-sand-dark text-xs font-bold tracking-wide transition">Emerald Cardamom</button>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-sand-dark p-8 sm:p-10 shadow-warm">
+        <div data-tab-panel="cinnamon" class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <img src="assets/images/ceylon-cinnamon.jpg" alt="Ceylon Cinnamon Guide" class="w-full h-56 object-cover rounded-2xl" />
+          </div>
+          <div class="md:col-span-7">
+            <h3 class="font-serif text-3xl font-bold text-espresso">True Ceylon Cinnamon (Cinnamomum verum)</h3>
+            <p class="text-sm text-nutmeg mt-2.5 leading-relaxed">Unlike harsh Cassia bark sold in supermarkets, genuine Alba Ceylon cinnamon has ultra-low coumarin levels, making it safe for daily wellness drinks and delicate pastries.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5 text-xs">
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cinnamon block uppercase tracking-wider mb-1">Best Culinary Pairings</strong>
+                Coffee, chai, lamb curries, apples, dark chocolate, yellow rice, oatmeal.
+              </div>
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cardamom block uppercase tracking-wider mb-1">Wellness Highlights</strong>
+                Rich in natural antioxidants; traditionally prized for healthy blood sugar balance.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-tab-panel="pepper" class="hidden grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <img src="assets/images/black-pepper.jpg" alt="Kandy Black Pepper Guide" class="w-full h-56 object-cover rounded-2xl" />
+          </div>
+          <div class="md:col-span-7">
+            <h3 class="font-serif text-3xl font-bold text-espresso">Kandy Estate Black Pepper (High Piperine)</h3>
+            <p class="text-sm text-nutmeg mt-2.5 leading-relaxed">Sri Lankan pepper naturally carries up to 2–3× higher piperine than ordinary commercial pepper, giving steaks and black curries a thrilling aromatic bite.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5 text-xs">
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cinnamon block uppercase tracking-wider mb-1">Best Culinary Pairings</strong>
+                Black pepper crab, grilled steaks, devilled dishes, creamy soups, golden milk.
+              </div>
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cardamom block uppercase tracking-wider mb-1">Wellness Highlights</strong>
+                Piperine enhances curcumin absorption from turmeric by up to 2,000%.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-tab-panel="turmeric" class="hidden grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <img src="assets/images/turmeric-chili.jpg" alt="Golden Turmeric Guide" class="w-full h-56 object-cover rounded-2xl" />
+          </div>
+          <div class="md:col-span-7">
+            <h3 class="font-serif text-3xl font-bold text-espresso">Sun-Cured Golden Turmeric (5.5%+ Curcumin)</h3>
+            <p class="text-sm text-nutmeg mt-2.5 leading-relaxed">Deep sunlit orange-gold color straight from heirloom Ceylon rhizomes—zero synthetic dyes, rich earthy perfume, and extraordinary natural curcumin potency.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5 text-xs">
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cinnamon block uppercase tracking-wider mb-1">Best Culinary Pairings</strong>
+                Coconut dhal, fish marinades, yellow rice, roasted cauliflower, golden lattes.
+              </div>
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cardamom block uppercase tracking-wider mb-1">Wellness Highlights</strong>
+                Natural anti-inflammatory powerhouse—always pair with a pinch of black pepper.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-tab-panel="cardamom" class="hidden grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <img src="assets/images/cardamom-cloves.jpg" alt="Emerald Cardamom Guide" class="w-full h-56 object-cover rounded-2xl" />
+          </div>
+          <div class="md:col-span-7">
+            <h3 class="font-serif text-3xl font-bold text-espresso">Knuckles Emerald Green Cardamom (8mm+ Bold)</h3>
+            <p class="text-sm text-nutmeg mt-2.5 leading-relaxed">Known as the “Queen of Spices,” our shade-grown pods are gently bruised right before cooking to unleash sweet eucalyptus and floral citrus aromatics.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5 text-xs">
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cinnamon block uppercase tracking-wider mb-1">Best Culinary Pairings</strong>
+                Biryanis, watalappan, Arabic coffee, masala chai, saffron desserts, spiced buns.
+              </div>
+              <div class="p-3.5 rounded-xl bg-parchment border border-sand-dark">
+                <strong class="text-cardamom block uppercase tracking-wider mb-1">Wellness Highlights</strong>
+                Traditionally chewed after meals as a natural digestive and breath freshener.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-parchment/80 py-12 border-t border-parchment/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-serif text-2xl font-bold tracking-[0.14em] text-parchment">SAFI SPICES</span>
+        <p class="text-xs text-parchment/55 mt-1">© 2026 Safi Spices (Pvt) Ltd. Pure Product of Sri Lanka.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-saffron transition">Home</a>
+        <a href="products.html" class="hover:text-saffron transition">Our Spices</a>
+        <a href="about.html" class="hover:text-saffron transition">Our Story</a>
+        <a href="wholesale.html" class="hover:text-saffron transition">Wholesale</a>
+        <a href="contact.html" class="hover:text-saffron transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
